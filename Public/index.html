@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Master - Backend Practice</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 min-h-screen font-sans">
+
+    <div class="max-w-3xl mx-auto py-12 px-4">
+        <header class="mb-10 text-center">
+            <h1 class="text-4xl font-extrabold text-slate-800 tracking-tight">Task Master</h1>
+            <p class="text-slate-500 mt-2">try nodemon</p>
+        </header>
+
+        <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 mb-8">
+            <div class="flex gap-2">
+                <input type="text" id="taskInput" placeholder="Apa yang mau dikerjakan hari ini?" 
+                    class="flex-1 px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-all">
+                <button id="addBtn" class="bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-3 rounded-xl font-semibold transition-colors">
+                    Tambah
+                </button>
+            </div>
+        </div>
+
+        <div class="flex justify-end">
+            <div class="flex gap-3">
+                <button id="loginButton" class="absolute top-6 right-4 p-2 bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-3 rounded-xl font-semibold transition-colors">
+                    <a href="login.html">login/sign up</a>
+                </button>
+            </div>
+        </div>
+
+        <div class="space-y-4" id="taskList">
+            <div class="flex items-center justify-between bg-white p-4 rounded-xl border border-slate-200 shadow-sm group">
+                <div class="flex items-center gap-4">
+                    <input type="checkbox" class="w-5 h-5 rounded border-slate-300 text-indigo-600 focus:ring-indigo-500 cursor-pointer">
+                    <span class="text-slate-700 font-medium">Contoh Task: Belajar Express JS Middleware</span>
+                </div>
+                <button class="text-slate-400 hover:text-red-500 transition-colors opacity-0 group-hover:opacity-100">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div id="emptyState" class="hidden text-center py-10">
+            <p class="text-slate-400 italic">Belum ada tugas. Waktunya santai!</p>
+        </div>
+    </div>
+
+    <script>
+        // SCRIPT LOGIC UNTUK FETCH KE BACKEND KAMU
+        const API_URL = 'http://localhost:3000/api/tasks';
+
+        // Kamu tinggal sesuaikan fungsi fetch di bawah ini 
+        // dengan route yang kamu buat di Express nanti.
+    </script>
+</body>
+</html>
